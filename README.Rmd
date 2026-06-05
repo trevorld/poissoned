@@ -44,15 +44,15 @@ set.seed(1)
 This package can be installed from CRAN
 
 ``` r
-install.packages('ctypesio')
+install.packages('poissoned')
 ```
 
 
 You can install from [GitHub](https://github.com/coolbutuseless/poissoned) with:
 
 ``` r
-# install.packages("devtools")
-devtools::install_github("coolbutuseless/poissoned")
+# install.packages("remotes")
+remotes::install_github("coolbutuseless/poissoned")
 ```
 
 

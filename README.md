@@ -27,15 +27,15 @@ Dimensions](https://www.cs.ubc.ca/~rbridson/docs/bridson-siggraph07-poissondisk.
 This package can be installed from CRAN
 
 ``` r
-install.packages('ctypesio')
+install.packages('poissoned')
 ```
 
 You can install from
 [GitHub](https://github.com/coolbutuseless/poissoned) with:
 
 ``` r
-# install.packages("devtools")
-devtools::install_github("coolbutuseless/poissoned")
+# install.packages("remotes")
+remotes::install_github("coolbutuseless/poissoned")
 ```
 
 Pre-built source/binary versions can also be installed from
